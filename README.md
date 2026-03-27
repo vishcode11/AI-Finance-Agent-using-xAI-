@@ -22,8 +22,9 @@ cd main.py
 2. Install the required dependencies:
 
 ```bash
-cd awesome-llm-apps/starter_ai_agents/xai_finance_agent
-pip install -r requirements.txt
+agno>=2.2.10
+duckduckgo-search
+yfinance
 ```
 
 3. Get your OpenAI API Key
